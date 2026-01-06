@@ -9,13 +9,14 @@ export function StatsTableHeader() {
         text-xs
         text-gray-400
         select-none
+        -mt-1
       "
     >
       <div>Sales</div>
-      <div className="ml-20">Revenue</div>
-      <div className="mr-5">Leads</div>
+      <div className="ml-8">Revenue</div>
+      <div className="-mr-2">Leads</div>
       <div>KPI</div>
-      <div>W/L</div>
+      <div className="-translate-x-8">W/L</div>
     </div>
   );
 }

@@ -37,14 +37,14 @@ const page = () => {
         {/* Main content */}
         <div className="flex-1">
           {/* Top navbar */}
-          <div className="sticky top-0 z-30 bg-[#f1eff0]/80 backdrop-blur supports-backdrop-filter:bg-[#f1eff0]/60">
-            <div className="mx-auto max-w-7xl px-4 py-3">
+          <div className="sticky top-0 z-10 -mt-6">
+            <div className="mx-auto max-w-7xl px-4 py-1">
               <Navbar />
             </div>
           </div>
           <div className="mx-auto max-w-7xl px-4 py-6">
             {/* Header (pixel-precise KPI and revenue block) */}
-            <div className="mb-6">
+            <div className="-mb-5">
               <HeroMetrics />
             </div>
 
@@ -52,27 +52,26 @@ const page = () => {
             <div className="mb-6">
               <TopContributorsRow />
             </div>
+            <div className="grid grid-cols-[540px_1fr] gap-8">
+              {/* LEFT COLUMN */}
+              <div className="flex flex-col gap-6">
+                {/* Top small cards */}
+                <div className="grid grid-cols-2 gap-4 max-w-140">
+                  <TopSourcesCard />
+                  <ReferrerDealsCard />
+                </div>
 
-                {/* Main grid */}
-                <div className="grid grid-cols-1 xl:grid-cols-[420px_1fr] gap-6">
-    {/* LEFT COLUMN */}
-    <div className="flex flex-col gap-6">
-      {/* Top small cards */}
-      <div className="grid grid-cols-2 gap-4 h-[220px]">
-        <TopSourcesCard />
-        <ReferrerDealsCard />
-      </div>
+                {/* Bottom large card */}
+                <div className=' -mt-2'>
+                  <PlatformValueCard />
+                </div>
+              </div>
 
-      {/* Bottom large card */}
-      <PlatformValueCard />
-    </div>
-
-    {/* RIGHT COLUMN */}
-    <div className="flex flex-col">
-      <SalesInsightsCard />
-    </div>
-  </div>
-
+              {/* RIGHT COLUMN */}
+              <div className="flex flex-col max-w-137.5">
+                <SalesInsightsCard />
+              </div>
+            </div>
           </div>
         </div>
       </div>

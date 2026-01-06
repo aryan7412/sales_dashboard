@@ -16,7 +16,7 @@ const HeroMetrics = () => {
   return (
     <div className="w-full">
       {/* Top Filter Bar */}
-      <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between py-2 w-full mb-4">
+      <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between py-2 w-full -mb-2">
         <div className="flex w-full sm:w-auto items-center gap-2">
           {/* Add User Button */}
           <button className="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center hover:bg-gray-50 transition-colors">
@@ -80,7 +80,7 @@ const HeroMetrics = () => {
       </div>
 
       {/* Title and Timeframe row */}
-      <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between py-1 mb-4 gap-2">
+      <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between py-1 gap-2">
         <h1 className="text-[26px] font-semibold text-[#9CA3AF] tracking-wider">New report</h1>
         <div className="flex items-center gap-4">
           <div className="flex items-center gap-2">

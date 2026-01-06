@@ -42,9 +42,9 @@ const data = [
 
 export default function TopSourcesCard() {
   return (
-    <div className="flex flex-col h-full">
+    <div className="flex flex-col max-h-25">
       {/* CARD */}
-      <div className="flex-1 rounded-3xl bg-gray-50 px-3 py-4 shadow-sm flex flex-col">
+      <div className="flex-1 rounded-3xl bg-gray-50 p-3 shadow-sm flex flex-col">
         {/* Header */}
         <div className="mb-4 flex items-center justify-between">
           <div className="flex items-center gap-2 text-gray-600">
@@ -57,9 +57,8 @@ export default function TopSourcesCard() {
             <IoFilterOutline className="h-3 w-3" />
           </button>
         </div>
-
         {/* List */}
-        <div className="space-y-2 flex-1">
+        <div className="space-y-1 -mt-3 flex-1">
           {data.map((item) => (
             <div
               key={item.name}
@@ -67,7 +66,7 @@ export default function TopSourcesCard() {
             >
               {/* Left */}
               <div className="flex items-center gap-2 min-w-0">
-                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gray-100">
+                <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-gray-100">
                   {item.icon}
                 </div>
                 <span className="truncate text-xs font-semibold text-gray-900">

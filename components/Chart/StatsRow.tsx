@@ -1,4 +1,4 @@
-type StatVariant = "dark" | "light";
+type StatVariant = "dark" | "light" | "transparent";
 
 type StatItem = {
   value: number | string;
@@ -34,7 +34,7 @@ export default function StatsRow({
 }: StatsRowProps) {
   return (
     <div
-      className={`flex items-center rounded-full px-2 py-1 shadow-sm ${bg}`}
+      className={`flex items-center rounded-full px-1 py-1  ${bg}`}
     >
       {/* Avatar + name */}
       <div className="flex items-center gap-2 w-40">
@@ -66,10 +66,7 @@ export default function StatsRow({
         {stats.slice(4, 6).map(renderStat)}
       </div>
 
-      {/* Chevron */}
-      <div className={`ml-auto ${wlClass}`}>
-        <span className="text-gray-400">⌄</span>
-      </div>
+      
     </div>
   );
 }
@@ -80,10 +77,13 @@ function renderStat(stat: { value: number | string; variant: StatVariant }) {
   const base =
     "min-w-[32px] rounded-full px-2 py-0.5 text-center text-xs font-semibold";
 
-  const variantStyles =
-    stat.variant === "dark"
-      ? "bg-gray-900 text-white"
-      : "bg-gray-100 text-gray-700";
+const variantStyles =
+  stat.variant === "dark"
+    ? "bg-gray-900 text-white"
+    : stat.variant === "light"
+    ? "bg-gray-100 text-gray-700"
+    : "bg-transparent text-gray-700";
+
 
   return (
     <span
