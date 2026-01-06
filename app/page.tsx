@@ -53,25 +53,25 @@ const page = () => {
               <TopContributorsRow />
             </div>
 
-            {/* Main grid */}
-            <div className="grid grid-cols-1 xl:grid-cols-[420px_1fr] gap-6">
-  {/* LEFT COLUMN */}
-  <div className="flex flex-col gap-6">
-    {/* Top small cards */}
-    <div className="grid grid-cols-2 gap-4">
-      <TopSourcesCard />
-      <ReferrerDealsCard />
+              {/* Main grid */}
+              <div className="grid grid-cols-1 xl:grid-cols-[400px_1fr] gap-6">
+    {/* LEFT COLUMN */}
+    <div className="flex flex-col gap-6">
+      {/* Top small cards */}
+      <div className="grid grid-cols-2 gap-4 h-[220px]">
+        <TopSourcesCard />
+        <ReferrerDealsCard />
+      </div>
+
+      {/* Bottom large card */}
+      <PlatformValueCard />
     </div>
 
-    {/* Bottom large card */}
-    <PlatformValueCard />
+    {/* RIGHT COLUMN */}
+    <div className="flex flex-col">
+      <SalesInsightsCard />
+    </div>
   </div>
-
-  {/* RIGHT COLUMN */}
-  <div>
-    <SalesInsightsCard />
-  </div>
-</div>
 
           </div>
         </div>

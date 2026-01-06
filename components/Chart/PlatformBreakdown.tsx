@@ -24,82 +24,88 @@ export default function PlatformBreakdown() {
       </div>
 
       {/* Platform grid */}
-      <div className="grid grid-cols-[240px_190px_170px] grid-rows-[auto_auto_auto] gap-1 p-0.5">
+      <div className="grid grid-cols-[1.2fr_1fr_1fr] grid-rows-[auto_auto] gap-2 p-0.5">
         {/* Dribbble */}
-        <div className="row-span-3 relative rounded-2xl bg-white px-2 py-0.5 overflow-hidden flex flex-col">
-          <div className="absolute right-0 top-0 h-full w-[20%] bg-[repeating-linear-gradient(135deg,#f3f3f3_0px,#f3f3f3_2px,transparent_2px,transparent_6px)]" />
-
-          <div className="relative z-10 flex items-center gap-1 mt-2 leading-none">
-            <FaDribbble className="h-5 w-5 text-pink-500" />
-            <span className="text-[11px] font-medium">Dribbble</span>
+        <div className="row-span-2 relative rounded-2xl bg-white px-3 py-3 overflow-hidden flex flex-col min-h-[140px]">
+          <div className="absolute right-0 top-0 h-full w-[25%] bg-[repeating-linear-gradient(135deg,#f3f3f3_0px,#f3f3f3_2px,transparent_2px,transparent_6px)]" />
+          
+          <div className="relative z-10 flex items-center gap-1.5 mb-2">
+            <div className="p-1 rounded-lg bg-pink-50">
+              <FaDribbble className="h-4 w-4 text-pink-500" />
+            </div>
+            <span className="text-xs font-semibold text-gray-800">Dribbble</span>
           </div>
 
-          <div className="relative z-10 mt-5 flex items-end gap-1 leading-none mt-auto mb-1">
-            <span className="text-[22px] font-semibold">45.3%</span>
-            <span className="text-[24px] text-gray-400">$71,048</span>
+          <div className="relative z-10 mt-auto">
+            <div className="flex items-baseline gap-2">
+              <span className="text-2xl font-bold text-gray-900">45.3%</span>
+              <span className="text-xl font-medium text-gray-300">$71,048</span>
+            </div>
           </div>
         </div>
 
-        {/* Instagram (static image) */}
-        <div className="row-span-2 relative rounded-2xl bg-white px-2 py-0.5 flex flex-col">
-          <div className="flex items-center gap-1 mt-2 leading-none">
-            <Image
-              src="/instagram.png"
-              alt="Instagram"
-              width={20}
-              height={20}
-            />
-            <span className="text-[11px] font-medium">Instagram</span>
+        {/* Instagram */}
+        <div className="relative rounded-2xl bg-white px-3 py-3 flex flex-col min-h-[80px]">
+          <div className="flex items-center gap-1.5 mb-2">
+            <div className="p-1 rounded-lg bg-orange-50">
+              <Image
+                src="/instagram.png"
+                alt="Instagram"
+                width={16}
+                height={16}
+                className="opacity-90"
+              />
+            </div>
+            <span className="text-xs font-semibold text-gray-800">Instagram</span>
           </div>
 
-          <div className="mt-4 leading-none mt-auto mb-1.5">
-            <span className="text-[14px] font-semibold">28.1%</span>{" "}
-            <span className="text-[14px] text-gray-400">$44,072</span>
+          <div className="mt-auto flex items-baseline gap-2">
+            <span className="text-sm font-bold text-gray-900">28.1%</span>
+            <span className="text-sm font-medium text-gray-300">$44,072</span>
           </div>
         </div>
 
         {/* Google */}
-        <div className="row-span-2 grid grid-rows-[7fr_3fr] gap-0.5">
-          <div className="relative rounded-2xl bg-white px-2 py-0.5 overflow-hidden flex flex-col">
-            <div className="absolute inset-0 bg-[repeating-linear-gradient(135deg,#f3f3f3_0px,#f3f3f3_2px,transparent_2px,transparent_6px)]" />
-
-            <div className="relative z-10 flex items-center gap-1 leading-none mt-1">
-              <FcGoogle className="h-7 w-7" />
-              <span className="text-[14px] font-medium">Google</span>
+        <div className="grid grid-rows-[1fr_auto] gap-2">
+          <div className="relative rounded-2xl bg-white px-3 py-3 overflow-hidden flex flex-col">
+            <div className="absolute inset-0 bg-[repeating-linear-gradient(135deg,#f3f3f3_0px,#f3f3f3_2px,transparent_2px,transparent_6px)] opacity-40" />
+            
+            <div className="relative z-10 flex items-center gap-1.5 mb-1">
+              <FcGoogle className="h-5 w-5" />
+              <span className="text-xs font-semibold text-gray-800">Google</span>
             </div>
 
-            <div className="relative z-10 leading-none mt-auto mb-1">
-              <span className="text-[14px] font-semibold">14.1%</span>{" "}
-              <span className="text-[14px] text-gray-400">$22,114</span>
+            <div className="relative z-10 mt-auto flex items-baseline gap-1.5">
+              <span className="text-sm font-bold text-gray-900">14.1%</span>
+              <span className="text-[11px] font-medium text-gray-400">$22,114</span>
             </div>
           </div>
 
           {/* Meta */}
-          <div className="flex rounded-xl bg-white px-4 py-px items-center">
-            <div className="flex items-center gap-1 leading-none">
-              <div className="h-2 w-2 rounded-full bg-black" />
-              <span className="text-[10px] font-medium">Meta</span>
+          <div className="flex rounded-xl bg-white px-3 py-2 items-center justify-between border border-gray-50 shadow-sm">
+            <div className="flex items-center gap-1.5">
+              <div className="h-1.5 w-1.5 rounded-full bg-blue-600" />
+              <span className="text-[10px] font-semibold text-gray-600">Meta</span>
             </div>
-
-            <div className="ml-auto leading-none">
-              <span className="text-[12px] font-semibold">5.4%</span>{" "}
-              <span className="text-[12px] text-gray-400">$8,469</span>
+            <div className="flex items-baseline gap-1">
+              <span className="text-[10px] font-bold text-gray-900">5.4%</span>
+              <span className="text-[9px] font-medium text-gray-400">$8,469</span>
             </div>
           </div>
         </div>
 
-        {/* Other */}
-        <div className="col-start-2 col-span-2 rounded-2xl bg-white px-3 py-2 flex items-center justify-between">
+        {/* Other - spanning across 2 columns */}
+        <div className="col-start-2 col-span-2 rounded-2xl bg-white px-3 py-2 flex items-center justify-between border border-gray-50 shadow-sm">
           <div className="flex items-center gap-2">
-            <ShoppingBagIcon className="h-4 w-4" />
-            <span className="text-[14px] font-medium leading-none">
-              Other
-            </span>
+            <div className="p-1 rounded-lg bg-gray-50">
+              <ShoppingBagIcon className="h-3 w-3 text-gray-500" />
+            </div>
+            <span className="text-xs font-semibold text-gray-800">Other</span>
           </div>
 
-          <div className="flex items-center gap-1 leading-none">
-            <span className="text-[14px] font-semibold">7.1%</span>
-            <span className="text-[14px] text-gray-400">$11,135</span>
+          <div className="flex items-center gap-2">
+            <span className="text-sm font-bold text-gray-900">7.1%</span>
+            <span className="text-sm font-medium text-gray-300">$11,135</span>
           </div>
         </div>
       </div>

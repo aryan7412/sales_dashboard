@@ -31,7 +31,7 @@ const barData: BarGroup[] = [
 
 const PlatformValueCard: React.FC = () => {
   return (
-    <div className="w-158 rounded-2xl bg-[#f3f3f3] p-4">
+    <div className="w-full rounded-2xl bg-[#f3f3f3] p-4">
       {/* Header */}
       <div className="mb-4 flex items-center justify-between">
         <div className="flex items-center gap-2">

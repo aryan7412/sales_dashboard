@@ -43,9 +43,9 @@ const data = [
 export default function TopSourcesCard() {
   return (
     // 🔹 SCALE WRAPPER (35% smaller)
-    <div className="origin-top-left scale-[0.65]">
+    <div className="flex flex-col h-full">
       {/* CARD */}
-      <div className="w-full max-w-sm rounded-3xl bg-gray-50 px-2 pt-4 pb-8 shadow-sm">
+      <div className="flex-1 rounded-3xl bg-gray-50 px-3 py-4 shadow-sm">
         {/* Header */}
         <div className="mb-4 flex items-center justify-between">
           <div className="flex items-center gap-2 text-gray-600">
@@ -53,35 +53,35 @@ export default function TopSourcesCard() {
             <ChevronDown className="h-4 w-4" />
           </div>
 
-          <button className="flex items-center gap-2 rounded-full border bg-white px-4 py-1.5 text-sm text-gray-700">
+          <button className="flex items-center gap-1 rounded-full border bg-white px-2 py-1 text-xs text-gray-700">
             Filters
-            <IoFilterOutline className="h-4 w-4" />
+            <IoFilterOutline className="h-3 w-3" />
           </button>
         </div>
 
         {/* List */}
-        <div className="space-y-3">
+        <div className="space-y-2">
           {data.map((item) => (
             <div
               key={item.name}
-              className="flex items-center justify-between rounded-2xl bg-white px-3 py-1"
+              className="flex items-center justify-between rounded-xl bg-white px-2 py-1"
             >
               {/* Left */}
-              <div className="flex items-center gap-3">
-                <div className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-100">
+              <div className="flex items-center gap-2 min-w-0">
+                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gray-100">
                   {item.icon}
                 </div>
-                <span className="text-base font-semibold text-gray-900">
+                <span className="truncate text-xs font-semibold text-gray-900">
                   {item.name}
                 </span>
               </div>
 
               {/* Right */}
-              <div className="flex items-center gap-4">
-                <span className="text-base font-semibold text-gray-900">
+              <div className="flex items-center gap-2">
+                <span className="text-xs font-semibold text-gray-900 whitespace-nowrap">
                   {item.amount}
                 </span>
-                <span className="rounded-full bg-gray-200 px-3 py-1 text-sm font-medium text-gray-800">
+                <span className="rounded-full bg-gray-200 px-2 py-0.5 text-[10px] font-medium text-gray-800">
                   {item.percent}
                 </span>
               </div>

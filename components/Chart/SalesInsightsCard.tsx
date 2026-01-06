@@ -174,18 +174,20 @@ export default function SalesInsightsCard() {
             </div>
           </div>
 
-          <PlatformBreakdown />
+          <div className="mt-2">
+            <PlatformBreakdown />
+          </div>
 
-        {/* Header */}
-        <div className="mb-2 flex items-center justify-between">
-          <h3 className="text-sm font-semibold text-gray-800">
-            Sales dynamic
-          </h3>
-          <MoveUpRight size={16} />
-        </div>
+          {/* Header */}
+          <div className="mb-2 mt-6 flex items-center justify-between">
+            <h3 className="text-sm font-semibold text-gray-800">
+              Sales dynamic
+            </h3>
+            <MoveUpRight size={16} className="text-gray-400" />
+          </div>
 
-        {/* Chart */}
-        <div className="relative h-24">
+          {/* Chart */}
+          <div className="relative h-28">
           <div className="absolute top-0 left-0 right-0 flex justify-between px-2 text-[11px] text-gray-400">
             {weeks.map((w) => (
               <span key={w.x}>{w.label}</span>
