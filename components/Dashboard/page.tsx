@@ -1,6 +1,6 @@
 import React from 'react'
 import { UserIcon } from '@/components/Dashboard/UserIcon';
-import { Plus, ChevronsUp } from 'lucide-react';
+import { Plus, ChevronsUp, ThumbsUp } from 'lucide-react';
 import { MdIosShare } from "react-icons/md";
 import { IoMdSwitch } from "react-icons/io";
 import { SidebarIcon } from '@/components/Sidebar/Icon'
@@ -83,6 +83,7 @@ const Dashboard = () => {
                     subtitle="Rolf Inc."
                     showStar
                 />
+                
             </div>
         </div>
     )

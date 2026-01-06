@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { ChevronDown, ChevronRight } from "lucide-react";
 
 interface SidebarTreeProps {
@@ -8,21 +8,25 @@ interface SidebarTreeProps {
   children: React.ReactNode;
 }
 
-const SidebarTree: React.FC<SidebarTreeProps> = ({
+export default function SidebarTree({
   label,
   badge,
   defaultOpen = true,
   children,
-}) => {
-  const [open, setOpen] = useState<boolean>(defaultOpen);
+}: SidebarTreeProps) {
+  const [open, setOpen] = useState(defaultOpen);
 
   return (
-    <div className="ml-2">
+    <div className="relative ml-2">
+      {/* Tree header */}
       <div
         onClick={() => setOpen(!open)}
-        className="flex items-center justify-between px-2 py-1.5 cursor-pointer hover:bg-gray-100 rounded-md"
+        className="relative flex items-center justify-between px-2 py-1.5 cursor-pointer hover:bg-gray-100 rounded-md"
       >
-        <div className="flex items-center gap-1">
+        {/* Vertical line */}
+        <span className="absolute left-0 top-0 h-full w-px bg-gray-300" />
+
+        <div className="flex items-center gap-1 pl-3">
           {open ? (
             <ChevronDown className="w-4 h-4" />
           ) : (
@@ -38,9 +42,12 @@ const SidebarTree: React.FC<SidebarTreeProps> = ({
         )}
       </div>
 
-      {open && <div className="ml-6 space-y-1">{children}</div>}
+      {/* Children */}
+      {open && (
+        <div className="relative ml-4 mt-1 space-y-1 border-l border-gray-300 pl-4">
+          {children}
+        </div>
+      )}
     </div>
   );
-};
-
-export default SidebarTree;
+}
