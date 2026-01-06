@@ -42,10 +42,9 @@ const data = [
 
 export default function TopSourcesCard() {
   return (
-    // 🔹 SCALE WRAPPER (35% smaller)
     <div className="flex flex-col h-full">
       {/* CARD */}
-      <div className="flex-1 rounded-3xl bg-gray-50 px-3 py-4 shadow-sm">
+      <div className="flex-1 rounded-3xl bg-gray-50 px-3 py-4 shadow-sm flex flex-col">
         {/* Header */}
         <div className="mb-4 flex items-center justify-between">
           <div className="flex items-center gap-2 text-gray-600">
@@ -60,7 +59,7 @@ export default function TopSourcesCard() {
         </div>
 
         {/* List */}
-        <div className="space-y-2">
+        <div className="space-y-2 flex-1">
           {data.map((item) => (
             <div
               key={item.name}

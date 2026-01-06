@@ -21,37 +21,36 @@ type BarItem = {
 const bars: BarItem[] = [
   {
     id: 1,
-    height: "h-36",
+    height: "h-20",
     icon: <FaBehance className="h-5 w-5 text-blue-500" />,
   },
   {
     id: 2,
-    height: "h-44",
+    height: "h-24",
     icon: <FaDribbble className="h-5 w-5 text-pink-500" />,
   },
   {
     id: 3,
-    height: "h-28",
+    height: "h-16",
     icon: <FaGoogle className="h-5 w-5 text-gray-700" />,
   },
   {
     id: 4,
-    height: "h-24",
+    height: "h-14",
     icon: <FaInstagram className="h-5 w-5 text-pink-600" />,
   },
   {
     id: 5,
-    height: "h-40",
+    height: "h-22",
     icon: <ShoppingBag className="h-5 w-5 text-gray-800" />,
   },
 ];
 
 const ReferrerDealsCard: FC = () => {
   return (
-    // 🔹 SCALE WRAPPER (35% smaller)
     <div className="flex flex-col h-full">
       {/* CARD */}
-      <div className="flex-1 rounded-3xl bg-gray-50 p-4 shadow-sm">
+      <div className="flex-1 rounded-3xl bg-gray-50 p-4 shadow-sm flex flex-col">
         {/* Header */}
         <div className="mb-4 flex items-center justify-between">
           <div className="flex items-center gap-2 text-gray-600">
@@ -66,7 +65,7 @@ const ReferrerDealsCard: FC = () => {
         </div>
 
         {/* Bars */}
-        <div className="mb-4 flex items-end justify-between gap-2">
+        <div className="mb-4 flex items-end justify-between gap-2 px-1">
           {bars.map((bar) => (
             <div key={bar.id} className="relative flex flex-col items-center">
               {/* Icon bubble */}
@@ -76,7 +75,7 @@ const ReferrerDealsCard: FC = () => {
 
               {/* Bar */}
               <div
-                className={`relative w-8 ${bar.height.replace('h-44', 'h-24').replace('h-36', 'h-20').replace('h-28', 'h-16').replace('h-24', 'h-14').replace('h-40', 'h-22')} overflow-hidden rounded-xl bg-white`}
+                className={`relative w-8 ${bar.height} overflow-hidden rounded-xl bg-white`}
               >
                 {/* Diagonal stripes */}
                 <div className="absolute inset-0 bg-[repeating-linear-gradient(135deg,#f3f4f6_0,#f3f4f6_2px,transparent_2px,transparent_6px)] opacity-50" />
@@ -86,7 +85,7 @@ const ReferrerDealsCard: FC = () => {
         </div>
 
         {/* Footer */}
-        <div className="text-gray-400 mt-auto">
+        <div className="text-gray-400 mt-auto pt-2">
           <p className="text-[10px] leading-tight">Deals amount</p>
           <div className="flex items-center gap-1">
             <p className="text-xs font-semibold text-gray-900 truncate">

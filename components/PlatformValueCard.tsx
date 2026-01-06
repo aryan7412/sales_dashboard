@@ -125,19 +125,19 @@ const PlatformValueCard: React.FC = () => {
 
 
             {/* Grouped bars */}
-            <div className="-mb-6 flex w-full items-end justify-between pr-14">
+            <div className="flex w-full items-end justify-between px-6 pb-2">
               {barData.map((group, i) => (
                 <div key={i} className="flex flex-col items-center">
                   {/* Value pill */}
-                  <span className="mb-1 mr-14 rounded-full bg-[#d7305e] px-2 py-0.5 text-xs text-white">
+                  <span className="mb-2 rounded-full bg-[#d7305e] px-2 py-0.5 text-[10px] font-semibold text-white">
                     {group.value}
                   </span>
 
-                  {/* Bars */}
-                  <div className="flex h-28 items-end gap-2">
+                  {/* Bars container */}
+                  <div className="flex h-24 items-end gap-1.5 mb-2">
                     {/* Striped main bar */}
                     <div
-                      className="relative w-8 overflow-hidden rounded-xl bg-[#dedede]"
+                      className="relative w-7 overflow-hidden rounded-xl bg-[#dedede]"
                       style={{ height: group.mainHeight }}
                     >
                       <div className="absolute inset-0 bg-[repeating-linear-gradient(45deg,#cfcfcf_0,#cfcfcf_4px,transparent_4px,transparent_8px)]" />
@@ -147,33 +147,39 @@ const PlatformValueCard: React.FC = () => {
                     {group.others.map((h, j) => (
                       <div
                         key={j}
-                        className="relative z-1 w-8 rounded-xl bg-[#dcdcdc]"
+                        className="relative z-1 w-7 rounded-xl bg-[#dcdcdc]"
                         style={{ height: h }}
                       />
                     ))}
                   </div>
 
                   {/* Avatars */}
-                  <div className="-mt-2 flex gap-5">
-                    <Image className="h-5 w-5 rounded-full border-2 border-white"
+                  <div className="flex -space-x-1.5 mb-2">
+                    <Image
+                      className="h-5 w-5 rounded-full border-2 border-[#f7f6f5] object-cover"
                       src="/Armin.png"
-                      alt="Armin_Image"
-                      height={100}
-                      width={100} />
-                    <Image className="h-5 w-5 rounded-full border-2 border-white"
+                      alt="Armin"
+                      height={20}
+                      width={20}
+                    />
+                    <Image
+                      className="h-5 w-5 rounded-full border-2 border-[#f7f6f5] object-cover"
                       src="/Eren.png"
-                      alt="Eren_Image"
-                      height={100}
-                      width={100} />
-                    <Image className="h-5 w-5 rounded-full border-2 border-white"
+                      alt="Eren"
+                      height={20}
+                      width={20}
+                    />
+                    <Image
+                      className="h-5 w-5 rounded-full border-2 border-[#f7f6f5] object-cover"
                       src="/Mikasa.png"
-                      alt="Mikasa_Image"
-                      height={100}
-                      width={100} />
+                      alt="Mikasa"
+                      height={20}
+                      width={20}
+                    />
                   </div>
 
                   {/* Month */}
-                  <span className="mt-3 text-xs text-gray-500">
+                  <span className="text-[11px] font-medium text-gray-500">
                     {group.month}
                   </span>
                 </div>

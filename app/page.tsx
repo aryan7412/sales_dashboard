@@ -53,8 +53,8 @@ const page = () => {
               <TopContributorsRow />
             </div>
 
-              {/* Main grid */}
-              <div className="grid grid-cols-1 xl:grid-cols-[400px_1fr] gap-6">
+                {/* Main grid */}
+                <div className="grid grid-cols-1 xl:grid-cols-[420px_1fr] gap-6">
     {/* LEFT COLUMN */}
     <div className="flex flex-col gap-6">
       {/* Top small cards */}
