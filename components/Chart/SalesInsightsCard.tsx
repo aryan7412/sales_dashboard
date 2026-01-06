@@ -127,41 +127,54 @@ export default function SalesInsightsCard() {
         />
       </div>
 
-      {/* Main content */}
-      <div
-        className="rounded-3xl px-3 py-4 w-full"
-        style={{
-          background:
-            "linear-gradient(135deg, #f1f7f8 0%, #f5e9f2 50%, #fae9e8 100%), linear-gradient(225deg, #fcf6f3 0%, transparent 60%)",
-        }}
-      >
-        {/* Secondary row */}
-        <div className="mb-1 -mt-5 mr-10 -ml-3 flex">
-          <StatsRow
-            avatar="https://i.pravatar.cc/100?img=22"
-            name="Mikasa A."
-            amount="$156,841"
-            stats={[
-              { value: 54, variant: "dark" },
-              { value: 103, variant: "light" },
-              { value: "0.89", variant: "light" },
-              { value: "39%", variant: "light" },
-              { value: 21, variant: "dark" },
-              { value: 33, variant: "light" },
-            ]}
-            bg="transparent"
-            salesClass="w-[180px]"
-            revenueClass="w-[110px]"
-            leadsClass="w-[90px]"
-            kpiClass="w-[60px]"
-            wlClass="w-[110px]"
-          />
-          <span className="bg-[#d72f59] rounded-full h-5 w-5 flex items-center justify-center mt-2.5">
-            <ChevronUp size={14} className="text-white" />
-          </span>
-        </div>
+        {/* Main content */}
+        <div
+          className="rounded-3xl px-3 py-4 w-full"
+          style={{
+            background:
+              "linear-gradient(135deg, #f1f7f8 0%, #f5e9f2 50%, #fae9e8 100%), linear-gradient(225deg, #fcf6f3 0%, transparent 60%)",
+          }}
+        >
+          {/* Secondary row */}
+          <div className="mb-2 mr-10 -ml-3 flex">
+            <StatsRow
+              avatar="https://i.pravatar.cc/100?img=22"
+              name="Mikasa A."
+              amount="$156,841"
+              stats={[
+                { value: 54, variant: "dark" },
+                { value: 103, variant: "light" },
+                { value: "0.89", variant: "light" },
+                { value: "39%", variant: "light" },
+                { value: 21, variant: "dark" },
+                { value: 33, variant: "light" },
+              ]}
+              bg="transparent"
+              salesClass="w-[180px]"
+              revenueClass="w-[110px]"
+              leadsClass="w-[90px]"
+              kpiClass="w-[60px]"
+              wlClass="w-[110px]"
+            />
+            <span className="bg-[#d72f59] rounded-full h-5 w-5 flex items-center justify-center mt-2.5">
+              <ChevronUp size={14} className="text-white" />
+            </span>
+          </div>
 
-        <PlatformBreakdown />
+          {/* Pills row */}
+          <div className="mb-4 flex gap-2 px-1">
+            <div className="rounded-full bg-white/60 px-3 py-0.5 text-[11px] font-medium text-gray-700 shadow-xs border border-white/40">
+              Top sales 💪
+            </div>
+            <div className="rounded-full bg-white/60 px-3 py-0.5 text-[11px] font-medium text-gray-700 shadow-xs border border-white/40">
+              Sales streak 🔥
+            </div>
+            <div className="rounded-full bg-white/60 px-3 py-0.5 text-[11px] font-medium text-gray-700 shadow-xs border border-white/40">
+              Top review 👏
+            </div>
+          </div>
+
+          <PlatformBreakdown />
 
         {/* Header */}
         <div className="mb-2 flex items-center justify-between">
