@@ -6,10 +6,13 @@ import {
   ResponsiveContainer,
   ReferenceLine,
 } from "recharts";
-import { ChevronUp, MoveUpRight } from "lucide-react";
+import { ChevronUp, ChevronDown, Star, MoveUpRight } from "lucide-react";
 import StatsRow from "@/components/Chart/StatsRow";
 import { StatsTableHeader } from "@/components/Chart/StatsTableHeader";
 import PlatformBreakdown from "@/components/Chart/PlatformBreakdown";
+import { AiOutlineBehanceSquare } from "react-icons/ai";
+import { FaDribbble } from "react-icons/fa";
+import Image from "next/image";
 
 /* ----------------------------- Types ----------------------------- */
 
@@ -108,7 +111,7 @@ export default function SalesInsightsCard() {
       <div className="mb-0.5 space-y-1">
         <StatsTableHeader />
         <StatsRow
-          avatar="https://i.pravatar.cc/100?img=32"
+          avatar="/Armin.png"
           name="Armin A."
           bg=" shadow-sm bg-white"
           amount="$209,633"
@@ -132,13 +135,14 @@ export default function SalesInsightsCard() {
         className="rounded-3xl px-3 py-1 w-full"
         style={{
           background:
-            "linear-gradient(135deg,#f2f6f8 0 %,#f4ebf1 50 %,#f8e6e4 100 %),linear-gradient(225deg,#fdf7f2 0%,transparent 60%)",
+            "linear-gradient(135deg, #f2f6f8 0%, #f4ebf1 50%, #f8e6e4 100%), linear-gradient(225deg, #fdf7f2 0%, transparent 60%)",
         }}
+
       >
         {/* Secondary row */}
         <div className="mb-2 -ml-3 flex">
           <StatsRow
-            avatar="https://i.pravatar.cc/100?img=22"
+            avatar="/Mikasa.png"
             name="Mikasa A."
             amount="$156,841"
             stats={[
@@ -231,14 +235,58 @@ export default function SalesInsightsCard() {
             </ResponsiveContainer>
           </div>
 
-          <div className="absolute bottom-3 left-2 right-2 h-1 rounded-full bg-linear-to-r from-yellow-400 via-green-400 to-pink-500" />
+          <div className="translate-y-25">
+            <div className="h-1 w-full rounded-full bg-linear-to-r from-red-400 via-yellow-400 to-green-400" />
+
+            {/* Behance marker */}
+            <div className="absolute -top-2 left-[12%] flex items-center gap-1">
+              <div className="relative flex h-5 w-5 items-center justify-center rounded-md bg-[#f4ecf1] text-blue-600">
+                <AiOutlineBehanceSquare size={18} className=" rounded-xl" />
+              </div>
+
+                <div className="absolute -top-1.5 left-3 flex h-3 w-3 items-center justify-center rounded-full bg-[#d6305c] ">
+                  <ChevronUp size={10} className="text-white" />
+                </div>
+            </div>
+
+            {/* Dribbble marker */}
+            <div className="absolute -top-2.5 left-[48%] flex items-center justify-center bg-[#f5e8eb] w-6 h-6">
+              <div className="relative flex h-4.5 w-4.5 items-center justify-center rounded-sm bg-[#d6305c] text-white shadow">
+                <FaDribbble size={12} />
+              </div>
+
+              <div className="absolute -top-1 left-4 flex h-3 w-3 items-center justify-center rounded-full bg-black">
+                <ChevronDown size={10} className="text-white" />
+              </div>
+            </div>
+
+            {/* User / Star marker */}
+            <div className="absolute -top-2 left-[90%] flex items-center justify-center bg-[#f8e7e5] h-5 w-6">
+              
+                <Image
+                  src="/Mikasa.png"
+                  alt="Mikasa"
+                  height={50}
+                  width={50}
+                  className="rounded-full object-cover h-4.5 w-4.5"
+                />
+                <Star
+                  size={9}
+                  className="absolute -top-1 left-3.5 fill-white text-[#d6305c]"
+                />
+              
+            </div>
+
+          </div>
+
+
         </div>
       </div>
 
       {/* Bottom row */}
       <div className=" mt-1">
         <StatsRow
-          avatar="https://i.pravatar.cc/100?img=12"
+          avatar="/Eren.png"
           name="Eren Y."
           bg=" shadow-sm bg-white"
           amount="$117,115"

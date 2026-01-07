@@ -2,10 +2,11 @@
 
 import React from 'react';
 import { Search, Menu, Plus } from 'lucide-react';
+import Image from 'next/image';
 
 const Header: React.FC = () => {
   return (
-    <header className="h-16 bg-[#F4F0F0] flex items-center justify-between px-2 sm:px-0">
+    <header className="h-12 bg-[#F4F0F0] flex items-center justify-between px-2 sm:px-0">
       {/* Search Bar Section */}
       <div className="flex items-center">
         <div className="relative">
@@ -16,7 +17,7 @@ const Header: React.FC = () => {
           <input
             type="text"
             placeholder="Try searching &quot;insights&quot;"
-            className="w-40 sm:w-60 md:w-80 lg:w-[400px] h-8 pl-10 pr-4 bg-white rounded-full text-[13px] text-[#6B7280] placeholder:text-[#9CA3AF] focus:outline-none border-none shadow-sm transition-all"
+            className="w-40 sm:w-60 md:w-80 lg:w-100 h-8 pl-10 pr-4 bg-white rounded-full text-[13px] text-[#6B7280] placeholder:text-[#9CA3AF] focus:outline-none border-none shadow-sm transition-all"
           />
         </div>
       </div>
@@ -32,10 +33,12 @@ const Header: React.FC = () => {
           </button>
           
           <div className="w-6 h-6 rounded-full overflow-hidden cursor-pointer border border-[#E5E7EB]">
-            <img 
+            <Image 
               alt="Profile" 
               className="w-full h-full object-cover" 
-              src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/test-clones/5b1e685c-fdda-4079-994c-f8fbe5b04013-acorn-globus-dashboard-theta-vercel-app/assets/icons/Profile-1.png"
+              src="/Profile.png"
+              height={100}
+              width={100}
             />
           </div>
         </div>

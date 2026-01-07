@@ -16,35 +16,19 @@ const page = () => {
     <div className="min-h-screen w-full bg-[#f1eff0]">
       <div className="flex">
         {/* Sidebar */}
-        {/* <div>
-          <Navbar />
-          <SidebarIcon name="LayoutGrid" variant="pink" />
-          <SidebarIcon name="Settings" />
-          <SidebarIcon name='FileText' />
-          <SidebarIcon name='Command' />
-          <SidebarIcon name='Waypoints' />
-          <SidebarIcon
-            type="react-icons"
-            icon={TbBrandHipchat}
-          />
-          <SidebarIcon
-            type="react-icons"
-            icon={PiExcludeSquareLight}
-          />
-        </div> */}
         <AppSidebar />
 
         {/* Main content */}
         <div className="flex-1">
           {/* Top navbar */}
-          <div className="sticky top-0 z-10 -mt-6">
+          <div className="top-0 z-10 -mt-1">
             <div className="mx-auto max-w-7xl px-4 py-1">
               <Navbar />
             </div>
           </div>
-          <div className="mx-auto max-w-7xl px-4 py-6">
+          <div className="mx-auto max-w-7xl px-4 py-4 bg-white rounded-4xl">
             {/* Header (pixel-precise KPI and revenue block) */}
-            <div className="-mb-5">
+            <div className="-mb-4">
               <HeroMetrics />
             </div>
 

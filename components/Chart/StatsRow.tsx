@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 type StatVariant = "dark" | "light" | "transparent";
 
 type StatItem = {
@@ -29,7 +31,6 @@ export default function StatsRow({
   revenueClass = "",
   leadsClass = "",
   kpiClass = "",
-  wlClass = "",
   bg = "bg-white",
 }: StatsRowProps) {
   return (
@@ -38,10 +39,12 @@ export default function StatsRow({
     >
       {/* Avatar + name */}
       <div className="flex items-center gap-2 w-40">
-        <img
+        <Image
           src={avatar}
           alt={name}
           className="h-7 w-7 rounded-full object-cover"
+          height={100}
+          width={100}
         />
         <span className="text-sm font-medium text-gray-900 truncate">
           {name}
@@ -65,8 +68,6 @@ export default function StatsRow({
       <div className={`flex gap-1 ${kpiClass}`}>
         {stats.slice(4, 6).map(renderStat)}
       </div>
-
-      
     </div>
   );
 }

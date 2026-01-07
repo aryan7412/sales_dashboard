@@ -1,7 +1,7 @@
 import { ChevronDown } from "lucide-react";
 import { FaDribbble } from "react-icons/fa";
 import { FcGoogle } from "react-icons/fc";
-import { FaBehanceSquare } from "react-icons/fa";
+import { FaBehance } from "react-icons/fa";
 import { IoFilterOutline } from "react-icons/io5";
 import { TfiAlignLeft } from "react-icons/tfi";
 import Image from "next/image";
@@ -30,7 +30,7 @@ const data = [
     name: "Behance",
     amount: "$89,935",
     percent: "11%",
-    icon: <FaBehanceSquare className="h-5 w-5 text-blue-500" />,
+    icon: <FaBehance className="h-5 w-5 text-blue-500" />,
   },
   {
     name: "Google",
@@ -44,7 +44,7 @@ export default function TopSourcesCard() {
   return (
     <div className="flex flex-col max-h-25">
       {/* CARD */}
-      <div className="flex-1 rounded-3xl bg-gray-50 p-3 shadow-sm flex flex-col">
+      <div className="flex-1 rounded-3xl bg-[#f0f0f0] p-3 shadow-sm flex flex-col">
         {/* Header */}
         <div className="mb-4 flex items-center justify-between">
           <div className="flex items-center gap-2 text-gray-600">
@@ -66,7 +66,7 @@ export default function TopSourcesCard() {
             >
               {/* Left */}
               <div className="flex items-center gap-2 min-w-0">
-                <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-gray-100">
+                <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full ">
                   {item.icon}
                 </div>
                 <span className="truncate text-xs font-semibold text-gray-900">

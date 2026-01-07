@@ -39,7 +39,7 @@ const barData: BarGroup[] = [
 
 const PlatformValueCard: React.FC = () => {
   return (
-    <div className="rounded-2xl bg-[#f3f3f3]">
+    <div className="rounded-2xl bg-[#f0f0f0]">
       {/* Header */}
       <div className=" flex items-center justify-between p-4">
         <div className="flex items-center gap-2">
@@ -136,14 +136,14 @@ const PlatformValueCard: React.FC = () => {
                       </span>
 
                       {/* Diagonal stripes */}
-                      <div className="absolute inset-0 bg-[repeating-linear-gradient(45deg,#cfcfcf_0,#cfcfcf_4px,transparent_4px,transparent_8px)]" />
+                      <div className="absolute inset-0 bg-[repeating-linear-gradient(135deg,#cfcfcf_0,#cfcfcf_4px,transparent_4px,transparent_8px)]" />
                     </div>
 
                     {/* COMPARISON BARS */}
                     {group.others.map((h, j) => (
                       <div
                         key={j}
-                        className="relative w-7 rounded-sm bg-[#dcdcdc]"
+                        className="relative w-7 rounded-sm bg-[#dcdcdc]/90"
                         style={{ height: h }}
                       />
                     ))}
