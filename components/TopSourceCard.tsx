@@ -42,17 +42,17 @@ const data = [
 
 export default function TopSourcesCard() {
   return (
-    <div className="flex flex-col max-h-25">
+    <div className="flex flex-col max-h-25 w-60 sm:w-full sm:max-w-none lg:max-w-none">
       {/* CARD */}
-      <div className="flex-1 rounded-3xl bg-[#f0f0f0] p-3 shadow-sm flex flex-col">
+      <div className="flex-1 rounded-3xl bg-[#f0f0f0] p-3 shadow-sm flex flex-col hover:shadow-md transition-shadow duration-300">
         {/* Header */}
         <div className="mb-4 flex items-center justify-between">
-          <div className="flex items-center gap-2 text-gray-600">
+          <div className="flex items-center gap-2 text-gray-600 hover:text-gray-800 transition-colors cursor-pointer">
             <TfiAlignLeft className="h-4 w-4" />
             <ChevronDown className="h-4 w-4" />
           </div>
 
-          <button className="flex items-center gap-1 rounded-full border bg-white px-2 py-1 text-xs text-gray-700">
+          <button className="flex items-center gap-1 rounded-full border bg-white px-2 py-1 text-xs text-gray-700 hover:bg-gray-50 hover:border-gray-300 transition-all duration-200">
             Filters
             <IoFilterOutline className="h-3 w-3" />
           </button>
@@ -62,24 +62,24 @@ export default function TopSourcesCard() {
           {data.map((item) => (
             <div
               key={item.name}
-              className="flex items-center justify-between rounded-xl bg-white px-2 py-1"
+              className="flex items-center justify-between rounded-xl bg-white px-2 py-1 hover:bg-gray-50 hover:shadow-sm transition-all duration-200 cursor-pointer group"
             >
               {/* Left */}
               <div className="flex items-center gap-2 min-w-0">
-                <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full ">
+                <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full group-hover:scale-110 transition-transform duration-200">
                   {item.icon}
                 </div>
-                <span className="truncate text-xs font-semibold text-gray-900">
+                <span className="truncate text-xs font-semibold text-gray-900 group-hover:text-[#E11D48] transition-colors">
                   {item.name}
                 </span>
               </div>
 
               {/* Right */}
               <div className="flex items-center gap-2">
-                <span className="text-xs font-semibold text-gray-900 whitespace-nowrap">
+                <span className="text-xs font-semibold text-gray-900 whitespace-nowrap group-hover:text-[#E11D48] transition-colors">
                   {item.amount}
                 </span>
-                <span className="rounded-full bg-gray-200 px-2 py-0.5 text-[10px] font-medium text-gray-800">
+                <span className="rounded-full bg-gray-200 px-2 py-0.5 text-[10px] font-medium text-gray-800 group-hover:bg-gray-300 transition-colors">
                   {item.percent}
                 </span>
               </div>

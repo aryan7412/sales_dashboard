@@ -1,7 +1,0 @@
-{
-  "projectId": "dd06e8dc-b853-4c98-bf6b-b34710daed22",
-  "createdAt": 1767669488000,
-  "startupCommands": [
-    "bun install; rm -rf .next && bun run next dev -p 3002"
-  ]
-}

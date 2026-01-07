@@ -39,28 +39,28 @@ const barData: BarGroup[] = [
 
 const PlatformValueCard: React.FC = () => {
   return (
-    <div className="rounded-2xl bg-[#f0f0f0]">
+    <div className="rounded-2xl bg-[#f0f0f0] hover:shadow-lg transition-shadow duration-300">
       {/* Header */}
       <div className=" flex items-center justify-between p-4">
-        <div className="flex items-center gap-2">
-          <FaDribbble className="h-8 w-8 text-[#d8305a]" />
+        <div className="flex items-center gap-2 group">
+          <FaDribbble className="h-8 w-8 text-[#d8305a] group-hover:scale-110 transition-transform duration-300" />
           <div>
-            <p className="text-xs text-gray-500">Platform value</p>
-            <p className="flex items-center gap-1 text-sm font-medium">
+            <p className="text-xs text-gray-500 group-hover:text-gray-600 transition-colors">Platform value</p>
+            <p className="flex items-center gap-1 text-sm font-medium group-hover:text-[#d8305a] transition-colors cursor-pointer">
               Dribbble
-              <ChevronDown className="h-4 w-4 text-gray-400" />
+              <ChevronDown className="h-4 w-4 text-gray-400 group-hover:text-gray-600 transition-colors" />
             </p>
           </div>
         </div>
 
         <div className="flex gap-0.5 rounded-lg bg-white p-0.5">
-          <button className="rounded-lg bg-black px-4 py-1 text-sm font-semibold text-white">
+          <button className="rounded-lg bg-black px-4 py-1 text-sm font-semibold text-white hover:bg-gray-800 transition-colors duration-200">
             Revenue
           </button>
-          <button className="rounded-lg bg-[#ececec] px-3 py-1 text-sm font-semibold">
+          <button className="rounded-lg bg-[#ececec] px-3 py-1 text-sm font-semibold hover:bg-gray-200 transition-colors duration-200">
             Leads
           </button>
-          <button className="rounded-lg bg-[#ececec] px-2 py-1 text-sm font-semibold">
+          <button className="rounded-lg bg-[#ececec] px-2 py-1 text-sm font-semibold hover:bg-gray-200 transition-colors duration-200">
             W/L
           </button>
         </div>
@@ -69,29 +69,29 @@ const PlatformValueCard: React.FC = () => {
       {/* Body */}
       <div className="flex">
         {/* LEFT PINK CARD */}
-        <div className="flex w-40 rounded-bl-2xl rounded-tr-3xl bg-[#d6305c] text-white">
+        <div className="flex w-40 rounded-bl-2xl rounded-tr-3xl bg-[#d6305c] text-white hover:bg-[#c11d48] transition-colors duration-300 cursor-pointer group">
           {/* Vertical label */}
           <div className="flex w-8 items-center justify-center">
-            <span className="rotate-270 whitespace-nowrap text-xs tracking-wide opacity-70">
+            <span className="rotate-270 whitespace-nowrap text-xs tracking-wide opacity-70 group-hover:opacity-90 transition-opacity">
               Average monthly
             </span>
           </div>
 
           {/* Stats */}
           <div className="flex-1 space-y-4 p-4">
-            <div>
+            <div className="group-hover:scale-105 transition-transform duration-300">
               <p className="text-xs opacity-80">Revenue</p>
               <p className="text-lg font-semibold">$18,552</p>
             </div>
 
-            <div>
+            <div className="group-hover:scale-105 transition-transform duration-300">
               <p className="text-xs opacity-80">Leads</p>
               <p className="text-sm">
                 373 <span className="opacity-70">97/276</span>
               </p>
             </div>
 
-            <div>
+            <div className="group-hover:scale-105 transition-transform duration-300">
               <p className="text-xs opacity-80">Win/lose</p>
               <p className="text-sm">
                 16% <span className="opacity-70">51/318</span>

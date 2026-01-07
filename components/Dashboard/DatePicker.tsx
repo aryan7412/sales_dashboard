@@ -35,10 +35,10 @@ export function DateRangePicker() {
       <PopoverTrigger asChild>
         <Button
           variant="outline"
-          className="w-55 justify-between rounded-full font-normal bg-gray-200"
+          className="w-auto min-w-[180px] sm:w-55 justify-between rounded-full font-normal bg-[#E5E7EB]/50 border border-[#E5E7EB] text-xs sm:text-sm text-[#374151] hover:border-gray-300 hover:bg-[#E5E7EB] transition-all duration-200"
         >
-          <span>{label}</span>
-          <ChevronDownIcon className="h-4 w-4 opacity-60" />
+          <span className="truncate">{label}</span>
+          <ChevronDownIcon className="h-3.5 w-3.5 text-gray-400 shrink-0" />
         </Button>
       </PopoverTrigger>
 

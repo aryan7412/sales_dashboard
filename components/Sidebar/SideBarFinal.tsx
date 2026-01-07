@@ -22,7 +22,7 @@ const Sidebar = () => {
   return (
     <div className="flex h-full select-none">
       {/* Primary Icon Sidebar (Narrow Left) */}
-      <aside className="w-15 bg-[#F4F0F0] flex flex-col items-center border-r border-gray-200/50 h-screen sticky top-0">
+      <aside className="w-15 bg-[#F4F0F0] flex flex-col items-center border-r border-gray-200/50 h-screen sticky top-0 hidden lg:flex">
         <div className="flex flex-col items-center pt-4 pb-2 w-full">
           {/* Brand Logo */}
           <div className="w-9 h-9 rounded-full bg-[#0F172A] flex items-center justify-center mb-10">
@@ -79,7 +79,7 @@ const Sidebar = () => {
       </aside>
 
       {/* Secondary Tree Navigation (Wide Right) */}
-      <aside className="w-50 bg-[#F4F0F0] flex flex-col h-screen overflow-y-auto scrollbar-hide border-r border-gray-200/50 sticky top-0">
+      <aside className="w-50 bg-[#F4F0F0] flex flex-col h-screen overflow-y-auto scrollbar-hide border-r border-gray-200/50 sticky top-0 hidden lg:flex">
         <button className="flex items-center gap-1.5 px-4 pt-5 pb-3 hover:opacity-80 transition-opacity">
           <span className="text-[15px] font-semibold text-gray-800">Codename.com</span>
           <ChevronDown className="w-4 h-4 text-gray-400" />
